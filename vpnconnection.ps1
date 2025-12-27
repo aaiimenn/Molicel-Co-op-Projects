@@ -1,0 +1,1 @@
+﻿add-VpnConnection -Name "Moli VPN Connection" -ServerAddress 209.121.60.42 -Force -TunnelType L2TP -L2TPPsk Lithium -AuthenticationMethod PAP -AllUserConnection

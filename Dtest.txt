@@ -1,0 +1,158 @@
+@Department: @{Department=Maintenance; Roles=System.Object[]}.Department
+Role: Building Service Technician
+Role: Facilities Manager
+Role: Millwright
+Role: Supervisor, Electrical Maintenance
+Role: Tool & Die Maker
+Role: Automation Technologist
+Role: Electrical & Instrument Technician
+Role: Apprentice Millwright
+Role: Instrumentation Co-op
+Role: Maintenance Assistant
+
+
+@Department: @{Department=Cell Engineering; Roles=System.Object[]}.Department
+Role: Senior Cell Engineer
+Role: Research Scientist - Cell Engineering
+Role: Senior Manager, Cell Engineering
+Role: Cell Engineer 
+Role: Senior Cell Technologist - Cell Engineering
+
+@Department: @{Department=Engineering Support Group; Roles=Instrumentation CooP2}.Department
+Role: Instrumentation CooP2
+
+@Department: @{Department=Electrical Maintenance; Roles=System.Object[]}.Department
+Role: Sr. Electronics Technologist
+Role: Supervisor, Robotics and Automation
+Role: Co-op Student - Robotics and Automation
+Role: Automation Technician
+
+@Department: @{Department=Applications; Roles=Senior Manager, Applications}.Department
+Role: Senior Manager, Applications
+
+@Department: @{Department=Quality; Roles=System.Object[]}.Department
+Role: VP of Quality and Engineering
+Role: Health and Safety Coordinator
+Role: Senior Battery Technologist
+Role: Supervisor, Quality Assurance
+Role: Battery Technician
+Role: Product Quality Engineer 
+
+@Department: @{Department=Logistics; Roles=System.Object[]}.Department
+Role: Logistics Manager
+Role: Logistics Assistant
+Role: Logistics Coordinator
+
+@Department: @{Department=Human Resources; Roles=System.Object[]}.Department
+Role: Payroll and Benefits Specialist
+Role: Human Resources & General Affairs Manager
+Role: People and Culture Manager
+Role: HR Generalist
+
+@Department: @{Department=Sales & Marketing; Roles=Director of Technology}.Department
+Role: Director of Technology
+
+@Department: @{Department=Material Research; Roles=System.Object[]}.Department
+Role: Research Technologist - Materials Research
+Role: Senior Manager, Materials Research
+Role: Staff Research Scientist - Materials Research
+Role: Senior Research Scientist - Materials Research
+Role: Research Assistant - Materials Research
+Role: Research Scientist
+Role: Microscopist
+Role: Associate Scientist
+Role: Research Scientist - Materials Research
+Role: R&D Engineer 
+Role: Associate Scientist - Materials Research
+Role: Co-op Student - R&D
+
+@Department: @{Department=R&D Engineering ; Roles=System.Object[]}.Department
+Role: Senior Process Engineer
+Role: Co-op Student - Engineering
+Role: Supervisor, Mechanical Engineering
+Role: Document Controller
+Role: Mechanical Engineer 
+Role: Industrial Engineer 
+Role: Senior Electrical Engineer
+Role: Chemical Process Engineer 
+Role: Director of Engineering, Special Projects
+
+
+
+@Department: @{Department=Information Systems; Roles=System.Object[]}.Department
+Role: Manager, Information Systems
+Role: Junior Programmer Analyst 
+Role: Global Administrator
+Role: Data Analyst/Contractor
+Role: Systems Administrator
+Role: Co-op Student - Information Technology
+Role: Network Administrator
+Role: IS Co-op
+
+@Department: @{Department=R&D; Roles=CTO}.Department
+Role: CTO
+
+
+@Department: @{Department=Executive; Roles=President}.Department
+Role: President
+
+@Department: @{Department=Operations; Roles=Executive VP}.Department
+Role: Executive VP
+
+@Department: @{Department=Cell Assembly - Model Plant; Roles=System.Object[]}.Department
+Role: Cell Assembly Technician
+Role: Team Lead, Cell Assembly
+
+@Department: @{Department=R & D (Cell Chemistry); Roles=Senior Research Scientist}.Department
+Role: Senior Research Scientist
+
+@Department: @{Department=Cell Technology; Roles=System.Object[]}.Department
+Role: Senior Research Scientist - Cell Technology
+Role: Assistant Scientist - Cell Technology
+Role: Research Technician - Cell Technology
+
+@Department: @{Department=Test Engineering; Roles=System.Object[]}.Department
+Role: Model Plant and Test Engineering Manager
+Role: Test Engineer 
+
+@Department: @{Department=Model Plant; Roles=Model Plant Coordinator}.Department
+Role: Model Plant Coordinator
+
+@Department: @{Department=Testing - Model Plant; Roles=System.Object[]}.Department
+Role: Testing Technician
+Role: Cell Testing Technician
+Role: Team Lead, Cell Testing
+
+@Department: @{Department=Sales; Roles=System.Object[]}.Department
+Role: Sales Manager
+Role: Sales Coordinator
+Role: Inside Sales Representative
+Role: Internal Sales Rep
+
+@Department: @{Department=Maintenance - Instrumentation; Roles=System.Object[]}.Department
+Role: Environmental Control PC
+Role: Powerlogic Control PC
+
+@Department: @{Department=Finance & Accounting; Roles=System.Object[]}.Department
+Role: Finance and Accounting Manager
+Role: Accounts Payable Administrator
+Role: Office Coordinator
+
+@Department: @{Department=Cell Chemistry; Roles=System.Object[]}.Department
+Role: Research Scientist
+Role: Research Technologist - Cell Chemistry
+Role: Lab Technician
+Role: Electrolyte Technician
+Role: Staff Research Scientist - Cell Chemistry
+Role: Associate Scientist - Cell Chemistry
+
+@Department: @{Department=Process - Model Plant; Roles=Process Technician}.Department
+Role: Process Technician
+
+@Department: @{Department=Production - Compression Slitting; Roles=System.Object[]}.Department
+Role: Common SAL Anode/Cathode Slitter General Account
+Role: Common Cathode Slitter General Account
+Role: Common Anode Slitter General Account
+
+@Department: @{Department=upload test; Roles=upload test}.Department
+Role: upload test
